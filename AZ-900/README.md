@@ -1,14 +1,20 @@
-# AZ-900: Azure Fundamentals (Start Here for Beginners)
+# AZ-900: Azure Fundamentals — 10-Day In-Depth Plan
 
-**Level:** Complete Beginner · **Exam Domains:** Cloud Concepts (25–30%), Azure Architecture & Services (35–40%), Management & Governance (30–35%)
+**Level:** Complete Beginner → Exam Ready · **Time:** 60–90 mins/day · **Passing Score:** 700/1000
 
-## How to Study AZ-900
-1. Read the 3 plain-English modules in order—no prior cloud experience needed.
-2. Create a [Free Azure Account](https://azure.microsoft.com/free/) to explore the Azure Portal while reading.
-3. Test yourself with the [15 Scenario Practice Questions](./practice-questions.md).
+## 10-Day In-Depth Schedule
+| Day | Topic | Focus |
+|---|---|---|
+| [Day 1](./days/day-01.md) | Cloud Computing, Shared Responsibility & CapEx/OpEx | Why cloud exists & who secures what |
+| [Day 2](./days/day-02.md) | Cloud Service Models (IaaS, PaaS, SaaS) & Deployment Models | Choosing the right cloud model |
+| [Day 3](./days/day-03.md) | Azure Architecture: Regions, Availability Zones & Hierarchy | Physical & logical Azure layout |
+| [Day 4](./days/day-04.md) | Azure Compute: VMs, Scale Sets, App Service, Functions & Containers | Where & how code runs |
+| [Day 5](./days/day-05.md) | Azure Networking: VNet, Subnets, NSG, VPN, ExpressRoute & DNS | Connecting & securing traffic |
+| [Day 6](./days/day-06.md) | Azure Storage: Blob Tiers & Redundancy (LRS/ZRS/GRS/RA-GRS) | Durable & cost-effective storage |
+| [Day 7](./days/day-07.md) | Azure Databases & Analytics Overview | Azure SQL, Cosmos DB, Synapse |
+| [Day 8](./days/day-08.md) | Identity & Security: Entra ID, MFA, Conditional Access & Zero Trust | Authentication & defense-in-depth |
+| [Day 9](./days/day-09.md) | Governance & Cost: RBAC, Policy, Locks, Purview & Pricing/TCO | Controlling access & cloud bills |
+| [Day 10](./days/day-10.md) | Monitoring, Advisor, Service Health & Full Mock Exam Review | Final exam readiness |
 
-## Modules
-- [Module 1: Cloud Concepts (IaaS/PaaS/SaaS, CapEx/OpEx, Shared Responsibility)](./01-cloud-concepts.md)
-- [Module 2: Core Azure Services (Compute, Storage, Networking, Databases)](./02-core-azure-services.md)
-- [Module 3: Security, Governance & Pricing (Entra ID, RBAC, Policy, Locks, SLA)](./03-security-governance-pricing.md)
-- [AZ-900 Practice Questions & Scenarios](./practice-questions.md)
+## Quick Summary & Practice
+- [Quick Summaries (`01`–`03`)](./01-cloud-concepts.md) · [AZ-900 Practice Questions](./practice-questions.md)

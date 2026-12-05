@@ -1,15 +1,21 @@
-# AZ-204: Developing Solutions for Microsoft Azure (Beginner → Expert)
+# AZ-204: Developing Solutions for Microsoft Azure — 10-Day In-Depth Plan
 
-**Prerequisites:** [AZ-900 Fundamentals](../AZ-900/README.md) (or basic cloud knowledge) + .NET / Node.js / Azure CLI basics.
+**Level:** Developer Associate (Beginner → Expert) · **Time:** 90–120 mins/day · **Passing Score:** 700/1000
 
-## Official AZ-204 Exam Domains
-1. **[Compute Solutions (25–30%)](./01-compute-solutions.md)** — App Service, Azure Functions, Containers (ACR, ACI, ACA)
-2. **[Azure Storage & Cosmos DB (15–20%)](./02-azure-storage-and-cosmos-db.md)** — Blob Storage (SAS, Lifecycle, Leases) & Cosmos DB (Partition Keys, Consistency, Change Feed)
-3. **[Azure Security (15–20%)](./03-azure-security.md)** — Entra ID (MSAL), Managed Identities, Key Vault
-4. **[Monitor, Troubleshoot & Optimize (10–15%)](./04-monitoring-and-caching.md)** — Application Insights, Redis Cache-Aside, Front Door/CDN
-5. **[Connect & Consume Services (20–25%)](./05-event-and-messaging.md)** — APIM, Event Grid, Event Hubs, Service Bus
-6. **[AZ-204 Practice Questions & Scenarios](./practice-questions.md)**
+## 10-Day In-Depth Schedule
+| Day | Domain | Topic |
+|---|---|---|
+| [Day 1](./days/day-01.md) | Compute | App Service Plans, Scaling, Diagnostics & Deployment Slots |
+| [Day 2](./days/day-02.md) | Compute | Azure Functions (Triggers, Bindings, Isolated Worker & Durable Functions) |
+| [Day 3](./days/day-03.md) | Compute | Containers (Docker, ACR `az acr build`, ACI & Container Apps) |
+| [Day 4](./days/day-04.md) | Storage | Blob Storage (.NET SDK, Leases, Lifecycle Rules & User Delegation SAS) |
+| [Day 5](./days/day-05.md) | Cosmos DB | Partition Keys, RU/s, 5 Consistency Levels & .NET SDK (`CosmosDbConsoleDemo`) |
+| [Day 6](./days/day-06.md) | Cosmos DB | Change Feed Processor & Real-Time Architecture (`Realtime-CosmosDb-example`) |
+| [Day 7](./days/day-07.md) | Security | Entra ID (MSAL), Managed Identities (`DefaultAzureCredential`) & Key Vault |
+| [Day 8](./days/day-08.md) | Monitor & Optimize | Application Insights (KQL, Live Metrics, Sampling) & Redis Cache-Aside |
+| [Day 9](./days/day-09.md) | Connect & Consume | API Management (APIM XML Policies, JWT, Rate Limit) & Azure Front Door |
+| [Day 10](./days/day-10.md) | Connect & Mock | Service Bus vs. Event Grid vs. Event Hubs + Exam Case-Study Strategy |
 
-## Existing .NET Code Projects in This Repo
-- **[Cosmos DB Console Demo](./Cosmos%20DB/CosmosDbConsoleDemo/)** — CRUD basics with the .NET Cosmos DB SDK (`Program.cs`, `TodoItem.cs`)
-- **[Real-Time Order & Inventory System](./Cosmos%20DB/Realtime-CosmosDb-example/)** — Production-style Web API (`Commerce.OrderApi`) + Azure Function Change Feed Processor (`Commerce.OrderProcessor`)
+## Existing .NET Code Projects & Practice
+- **[Cosmos DB Console Demo](./Cosmos%20DB/CosmosDbConsoleDemo/)** · **[Real-Time Order System](./Cosmos%20DB/Realtime-CosmosDb-example/)**
+- **[Domain Quick Summaries (`01`–`05`)](./01-compute-solutions.md)** · **[AZ-204 Practice Questions](./practice-questions.md)**
