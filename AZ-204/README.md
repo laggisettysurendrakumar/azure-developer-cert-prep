@@ -16,6 +16,5 @@
 | [Day 9](./days/day-09.md) | Connect & Consume | API Management (APIM XML Policies, JWT, Rate Limit) & Azure Front Door |
 | [Day 10](./days/day-10.md) | Connect & Mock | Service Bus vs. Event Grid vs. Event Hubs + Exam Case-Study Strategy |
 
-## Existing .NET Code Projects & Practice
+## Existing .NET Code Projects
 - **[Cosmos DB Console Demo](./Cosmos%20DB/CosmosDbConsoleDemo/)** · **[Real-Time Order System](./Cosmos%20DB/Realtime-CosmosDb-example/)**
-- **[Domain Quick Summaries (`01`–`05`)](./01-compute-solutions.md)** · **[AZ-204 Practice Questions](./practice-questions.md)**

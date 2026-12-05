@@ -9,6 +9,5 @@
   3. **Resource Health:** Diagnostic health of *one specific* VM or database (`Available` vs. `Unavailable`).
 
 ## 2. Final AZ-900 Exam Checklist
-- [ ] Complete all questions in [AZ-900 Practice Questions](../practice-questions.md).
 - [ ] Take the free [Microsoft Learn AZ-900 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) and score **85%+**.
 - [ ] Review your missed answers on **Redundancy (LRS/ZRS/GRS)**, **Service Health vs. Advisor**, and **RBAC vs. Azure Policy**!

@@ -15,6 +15,3 @@
 | [Day 8](./days/day-08.md) | Identity & Security: Entra ID, MFA, Conditional Access & Zero Trust | Authentication & defense-in-depth |
 | [Day 9](./days/day-09.md) | Governance & Cost: RBAC, Policy, Locks, Purview & Pricing/TCO | Controlling access & cloud bills |
 | [Day 10](./days/day-10.md) | Monitoring, Advisor, Service Health & Full Mock Exam Review | Final exam readiness |
-
-## Quick Summary & Practice
-- [Quick Summaries (`01`–`03`)](./01-cloud-concepts.md) · [AZ-900 Practice Questions](./practice-questions.md)

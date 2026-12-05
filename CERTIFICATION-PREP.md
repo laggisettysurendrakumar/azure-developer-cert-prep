@@ -21,7 +21,7 @@ This guide covers **exam logistics, study strategy, and exam-day tactics** so yo
 ## 2. Recommended 20-Day Study Schedule
 
 - **Phase 1 (Days 1–10): [AZ-900 10-Day In-Depth Plan](./AZ-900/README.md)**  
-  *60–90 mins/day.* Build rock-solid cloud intuition, core Azure services, networking, redundancy, governance, and cost management. Take [AZ-900 Practice Questions](./AZ-900/practice-questions.md) + official Microsoft Learn free Practice Assessment (target **85%+** before booking).
+  *60–90 mins/day.* Build rock-solid cloud intuition, core Azure services, networking, redundancy, governance, and cost management. Take the official Microsoft Learn free Practice Assessment (target **85%+** before booking).
 - **Phase 2 (Days 1–10): [AZ-204 10-Day In-Depth Plan](./AZ-204/README.md)**  
   *90–120 mins/day.* Master Compute, Storage/Cosmos DB, Security/Managed Identity, App Insights/Redis, and Service Bus/Event Grid/APIM. Run the `.NET` Cosmos DB projects in `AZ-204/Cosmos DB/` and target **80%+** on MS Learn AZ-204 practice assessments.
 
